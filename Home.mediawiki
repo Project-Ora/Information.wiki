@@ -1,1 +1,6 @@
 == Welcome to the Ora wiki & documentation! ==
+
+Newest features!
+
+[[Setup|/setup]]
+[[Purge|/purge]]
