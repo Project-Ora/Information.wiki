@@ -1,0 +1,6 @@
+Purge is a feature for mass deleting messages:
+
+=== Usage: ===
+/purge <amount of messages to purge>
+
+Min 2 messages Max 100 messages can be purged!
